@@ -6,5 +6,9 @@ Ideas and features list
 | Send live positions to OGN  | Idea |
 | Generate site flight sheets | |
 | Generate IGC files | In progress |
+| Competition Tracking | |
+| Generate searchable stats for IGC files | |
+|
+
 
 
