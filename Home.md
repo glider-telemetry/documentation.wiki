@@ -1,6 +1,6 @@
-Features list
+Ideas and features list
 
-| First Header  | Second Header |
+| Features | Status |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Send position of glider in the vincinity back to the tracker | Idea  |
+| Send live positions to OGN  |  |
